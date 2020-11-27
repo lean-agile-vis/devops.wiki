@@ -1,0 +1,1 @@
+![Balanced ScoreCard](https://www.professionalacademy.com/media/images/Balanced%20Scorecard3.png)
